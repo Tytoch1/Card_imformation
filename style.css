@@ -51,7 +51,9 @@ body {
 
 .S_T {
   display: inline-block;
-  font-family: "Arial Black", Arial, sans-serif;
+   font-family: "Trade Winds", system-ui;
+  font-weight: 400;
+  font-style: normal;
   font-size: 40px;
   text-transform: uppercase;
   letter-spacing: 2px;
