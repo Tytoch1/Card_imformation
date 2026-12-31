@@ -248,3 +248,55 @@ body {
     height: 170px;
   }
 }
+
+/* Laptop and PC keep your original style.css design */
+
+/* Only lets the page scroll and keeps slides in position */
+body {
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.wrapper_container {
+  position: relative;
+}
+
+/* Tablet and phone */
+@media (max-width: 640px) {
+  .header { width: 95%; }
+  .h1_header { font-size: 36px; }
+  .S_T { font-size: 22px; }
+
+  .slider_box {
+    flex-wrap: wrap;
+    gap: 15px 40px;
+  }
+
+  /* Slide on top, buttons underneath */
+  .wrapper_container {
+    order: -1;
+    flex-basis: 100%;
+    min-width: 0;
+  }
+
+  .pic_container {
+    gap: 15px;
+    padding: 18px;
+  }
+
+  .p_1 { font-size: 18px; line-height: 32px; }
+
+  .under_information {
+    width: fit-content;
+    max-width: 95%;
+  }
+
+  .saved_card { gap: 16px; }
+
+  .saved_card img {
+    width: 140px;
+    height: 140px;
+  }
+
+  .under_text { font-size: 17px; line-height: 27px; }
+}
